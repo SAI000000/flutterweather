@@ -1,17 +1,36 @@
-# weather_app
+# 🌦️ SkyCast - Modern Weather Experience
 
-A new Flutter project.
+SkyCast is a sleek, interactive weather application built with **Flutter**. It goes beyond simple data by providing a dynamic, visually immersive experience that adapts to the environment.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+*   **Dynamic UI Gradients:** The background colors shift automatically based on weather conditions (e.g., Warm oranges for sunny days, deep indigos for thunderstorms).
+*   **Real-time Geolocation:** Automatically fetches weather for your current city using the device's GPS.
+*   **Global Search:** Quickly find weather details for any city in the world.
+*   **Glassmorphic Design:** Modern UI elements with translucency and blurred effects for a premium feel.
+*   **High-Fidelity Icons:** Uses OpenWeather's official icon set mapped to interactive layouts.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🎨 UI Design Philosophy
+
+As a software engineer focused on design, I built this app using a **"Contextual UI"** approach:
+*   **Visual Feedback:** Every weather state has a unique color identity.
+*   **Responsiveness:** Built using Flutter's flexible layout system to ensure it looks great on any screen size.
+*   **Clean Typography:** Utilizing Google Fonts (Poppins) for maximum readability.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+*   Flutter SDK installed
+*   An API Key from [OpenWeatherMap](https://openweathermap.org/api)
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/SAI000000/flutterweather.git](https://github.com/SAI000000/flutterweather.git)

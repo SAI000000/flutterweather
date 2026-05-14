@@ -29,8 +29,3 @@ As a software engineer focused on design, I built this app using a **"Contextual
 *   Flutter SDK installed
 *   An API Key from [OpenWeatherMap](https://openweathermap.org/api)
 
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/SAI000000/flutterweather.git](https://github.com/SAI000000/flutterweather.git)
